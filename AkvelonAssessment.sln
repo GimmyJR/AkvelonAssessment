@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AkvelonAssessment", "AkvelonAssessment\AkvelonAssessment.csproj", "{2E866611-DDDD-4989-BD6E-8F9F774F2C7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AkvelonAssessment.Tests", "AkvelonAssessment.Tests\AkvelonAssessment.Tests.csproj", "{053FD28B-588E-40B5-8961-B394CFAF23F8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E866611-DDDD-4989-BD6E-8F9F774F2C7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E866611-DDDD-4989-BD6E-8F9F774F2C7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E866611-DDDD-4989-BD6E-8F9F774F2C7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E866611-DDDD-4989-BD6E-8F9F774F2C7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{053FD28B-588E-40B5-8961-B394CFAF23F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{053FD28B-588E-40B5-8961-B394CFAF23F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{053FD28B-588E-40B5-8961-B394CFAF23F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{053FD28B-588E-40B5-8961-B394CFAF23F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {633E90F4-D914-43D7-A011-6713DE3021E3}
+	EndGlobalSection
+EndGlobal
